@@ -77,6 +77,41 @@
         "certainty": 90
       },
       {
+        "id": "e6",
+        "label": "e-6",
+        "process": "slide",
+        "lab": "pier",
+        "certainty": 100
+      },
+      {
+        "id": "c41-jp",
+        "label": "カラーネガ",
+        "process": "color",
+        "lab": "pier",
+        "certainty": 95
+      },
+      {
+        "id": "e6-jp",
+        "label": "リバーサル",
+        "process": "slide",
+        "lab": "pier",
+        "certainty": 95
+      },
+      {
+        "id": "c41-zh",
+        "label": "彩色负片",
+        "process": "color",
+        "lab": "*",
+        "certainty": 80
+      },
+      {
+        "id": "e6-zh",
+        "label": "反转片",
+        "process": "slide",
+        "lab": "*",
+        "certainty": 80
+      },
+      {
         "id": "invalid-1",
         "label": null,
         "process": "color",
